@@ -1,0 +1,14 @@
+C:\Users\pkhot\source\repos\DataProcessing\bin\Debug\net8.0\DataProcessing.exe
+C:\Users\pkhot\source\repos\DataProcessing\bin\Debug\net8.0\DataProcessing.deps.json
+C:\Users\pkhot\source\repos\DataProcessing\bin\Debug\net8.0\DataProcessing.runtimeconfig.json
+C:\Users\pkhot\source\repos\DataProcessing\bin\Debug\net8.0\DataProcessing.dll
+C:\Users\pkhot\source\repos\DataProcessing\bin\Debug\net8.0\DataProcessing.pdb
+C:\Users\pkhot\source\repos\DataProcessing\obj\Debug\net8.0\DataProcessing.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pkhot\source\repos\DataProcessing\obj\Debug\net8.0\DataProcessing.AssemblyInfoInputs.cache
+C:\Users\pkhot\source\repos\DataProcessing\obj\Debug\net8.0\DataProcessing.AssemblyInfo.cs
+C:\Users\pkhot\source\repos\DataProcessing\obj\Debug\net8.0\DataProcessing.csproj.CoreCompileInputs.cache
+C:\Users\pkhot\source\repos\DataProcessing\obj\Debug\net8.0\DataProcessing.dll
+C:\Users\pkhot\source\repos\DataProcessing\obj\Debug\net8.0\refint\DataProcessing.dll
+C:\Users\pkhot\source\repos\DataProcessing\obj\Debug\net8.0\DataProcessing.pdb
+C:\Users\pkhot\source\repos\DataProcessing\obj\Debug\net8.0\DataProcessing.genruntimeconfig.cache
+C:\Users\pkhot\source\repos\DataProcessing\obj\Debug\net8.0\ref\DataProcessing.dll
